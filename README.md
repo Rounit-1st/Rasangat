@@ -1,11 +1,11 @@
-# 🍕 Rasangat Food Ordering Platform — Summary
+# 🍕 Rasangat Food Ordering Platform
 
 A full-stack food ordering web application built using React.js, Node.js, Express.js, and MongoDB, enabling seamless food browsing, cart management, order placement, and secure online payments. :contentReference[oaicite:0]{index=0}  
 
 ---
 
 ## 🚀 Overview
-Susangat is a scalable, production-ready food delivery platform designed with a **modular full-stack architecture**. It supports both **customer-facing operations** and an **admin management system**, ensuring smooth end-to-end order processing.
+Rusangat is a scalable, production-ready food delivery platform designed with a **modular full-stack architecture**. It supports both **customer-facing operations** and an **admin management system**, ensuring smooth end-to-end order processing.
 
 ---
 
